@@ -1,0 +1,28 @@
+# Variables de entorno y credenciales
+.env
+.env.*
+!.env.example
+credentials/
+
+# Dependencias
+node_modules/
+
+# Datos locales de n8n
+.n8n/
+n8n_data/
+data/
+
+# Registros de usuarios y pagos
+*.xlsx
+*.csv
+*.sqlite
+*.db
+
+# Archivos temporales
+*.log
+__pycache__/
+.venv/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
