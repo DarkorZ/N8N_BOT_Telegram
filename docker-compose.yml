@@ -1,7 +1,9 @@
+name: n8n_telegram
+
 
 services:
   n8n:
-    image: n8nio/n8n:${N8N_VERSION}
+    image: n8nio/n8n:2.49.6
     container_name: n8n_telegram
     restart: unless-stopped
 

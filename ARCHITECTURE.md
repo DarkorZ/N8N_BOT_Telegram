@@ -15,11 +15,11 @@ flowchart LR
 
 ## 2. Infraestructura Docker
 
-La configuración se verificó en [docker-compose.yml](docker-compose.yml). La plantilla fija `N8N_VERSION=2.49.6` y muestra una URL ficticia. Los valores operativos se suministran en el `.env` local.
+La configuración se verificó en [docker-compose.yml](docker-compose.yml). Compose fija la imagen en n8n 2.49.6 y la plantilla muestra una URL ficticia. Los valores operativos se suministran en el `.env` local.
 
 | Elemento | Configuración |
 | --- | --- |
-| Servicio e imagen | `n8n`, imagen oficial `n8nio/n8n:${N8N_VERSION}` |
+| Servicio e imagen | `n8n`, imagen oficial `n8nio/n8n:2.49.6` |
 | Contenedor y reinicio | `n8n_telegram`, `unless-stopped` |
 | Puerto | `127.0.0.1:5678:5678`, interfaz local en `http://localhost:5678` |
 | Zona horaria | `TZ=America/Guayaquil` y `GENERIC_TIMEZONE=America/Guayaquil` |

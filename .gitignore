@@ -23,3 +23,39 @@ credentials.json
 
 # Dependencias
 node_modules/
+# Copias de seguridad, bases de datos y registros locales
+ResidencialAdm_Backup/
+*.bak
+*.backup
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite-journal
+*.sqlite3
+*.sqlite3-*
+*.tgz
+*.gz
+*.zip
+*.7z
+*.rar
+*.sha256
+*.log
+*.csv
+*.xls
+*.xlsx
+private/
+personal/
+secrets/
+
+# Material de autenticacion
+*credentials*.json
+*client_secret*.json
+*service-account*.json
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+docker-compose.override.yml

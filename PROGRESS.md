@@ -52,3 +52,11 @@ Las confirmaciones se basan en resultados reportados y capturas del desarrollo. 
 ### Siguiente paso
 
 Verificar los casos pendientes de la Fase 2.1 con datos ficticios y registrar los resultados. Después de la verificación y con autorización, iniciar la Fase 2.2 para validar y guardar el nombre y solicitar el departamento. Siguen por definir el origen de la fecha del pago y los requisitos específicos de reservas.
+
+## 30 de noviembre de 2026 · Documentación y portabilidad de la demo v1.0
+
+- Cerrado el desarrollo funcional según el alcance entregado. La demo reporta pagos en Google Sheets y reserva estacionamientos. La etiqueta `v1.0.0` apunta a `bf83bd7`.
+- Confirmados n8n e imagen Docker 2.49.6, SQLite, montajes persistente y de recursos, zona horaria `America/Guayaquil` y `N8N_WEBHOOK_URL`. Docker carece de una clave externa configurada. Compose fija la imagen y el nombre de proyecto para conservar el nombre del volumen en otro equipo.
+- Con autorización se detuvo temporalmente n8n y se copiaron en solo lectura el volumen y `./data` mediante Alpine. Los archivos privados quedaron fuera del repositorio. El respaldo de n8n mide 12.523.650 bytes y el de recursos 10.440 bytes. La lectura de ambos archivos y sus SHA-256 fue satisfactoria. El archivo de n8n incluye SQLite y `config`. Tras reiniciar, Docker reportó `running` y `/healthz` devolvió HTTP 200.
+- Preparados los scripts de respaldo, restauración, arranque y parada y la guía de migración. Verificados el análisis sintáctico de PowerShell, la configuración de Compose, la imagen efectiva y el rechazo de un destino o respaldo existente. La extracción se probó en Alpine aislado con archivos ficticios. Inicio y parada se revisaron con `-WhatIf`.
+- Pendientes en el equipo de destino la restauración completa, el registro del webhook, `/start`, el acceso OAuth y el recorrido de presentación con datos ficticios.
