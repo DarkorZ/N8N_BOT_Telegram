@@ -1,0 +1,48 @@
+{
+  "nodes": [
+    {
+      "parameters": {
+        "resource": "message",
+        "operation": "editMessageText",
+        "messageType": "message",
+        "chatId": "={{ $json.chat_id }}",
+        "messageId": "={{ $json.message_id }}",
+        "text": "={{ $json.mensaje }}",
+        "replyMarkup": "inlineKeyboard",
+        "inlineKeyboard": {
+          "rows": [
+            {
+              "row": {
+                "buttons": [
+                  {
+                    "text": "={{ $json.filas[0][0].text }}",
+                    "additionalFields": {
+                      "callback_data": "={{ $json.filas[0][0].callback_data }}"
+                    }
+                  },
+                  {
+                    "text": "={{ $json.filas[0][1].text }}",
+                    "additionalFields": {
+                      "callback_data": "={{ $json.filas[0][1].callback_data }}"
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "additionalFields": {}
+      },
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        0,
+        0
+      ],
+      "id": "d273438f-59f6-487a-8233-d1a5c420f700",
+      "name": "Mostrar Jornadas"
+    }
+  ],
+  "connections": {},
+  "pinData": {}
+}

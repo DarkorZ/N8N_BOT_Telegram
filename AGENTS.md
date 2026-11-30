@@ -12,3 +12,11 @@
 - Actualiza `PROGRESS.md` después de cada tarea.
 
 Consulta `REQUIREMENTS.md` para el alcance y `ROADMAP.md` para la secuencia de fases. La arquitectura y la planificación se revisan externamente mediante ChatGPT.
+
+## Trabajo con n8n y Git
+
+- Configura los workflows y las Data Tables manualmente desde la interfaz de n8n.
+- Usa Codex para documentación, revisión técnica y mantenimiento de Git.
+- Solicita autorización antes de modificar o exportar workflows, y antes de realizar commit, push o merge.
+- Mantén el alcance de una demo funcional y evita incorporar tecnologías innecesarias.
+- Registra en `PROGRESS.md` las decisiones, resultados de pruebas y pendientes después de cada etapa relevante.

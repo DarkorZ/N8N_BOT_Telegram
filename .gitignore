@@ -1,28 +1,25 @@
-# Variables de entorno y credenciales
+# Variables privadas
 .env
 .env.*
 !.env.example
+
+# Respaldos
+backups/
+*.tar
+*.tar.gz
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+
+# Datos privados
+.n8n/
+n8n_data/
+data/*
+!data/.gitkeep
+
+# Credenciales
 credentials/
+credentials.json
 
 # Dependencias
 node_modules/
-
-# Datos locales de n8n
-.n8n/
-n8n_data/
-data/
-
-# Registros de usuarios y pagos
-*.xlsx
-*.csv
-*.sqlite
-*.db
-
-# Archivos temporales
-*.log
-__pycache__/
-.venv/
-
-# Sistema operativo
-.DS_Store
-Thumbs.db

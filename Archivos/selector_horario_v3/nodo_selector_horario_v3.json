@@ -1,0 +1,126 @@
+{
+  "nodes": [
+    {
+      "parameters": {
+        "resource": "message",
+        "operation": "editMessageText",
+        "messageType": "message",
+        "chatId": "={{ $json.chat_id }}",
+        "messageId": "={{ $json.message_id }}",
+        "text": "={{ $json.mensaje }}",
+        "replyMarkup": "inlineKeyboard",
+        "inlineKeyboard": {
+          "rows": [
+            {
+              "row": {
+                "buttons": [
+                  {
+                    "text": "={{ $json.filas[0][0].text }}",
+                    "additionalFields": {
+                      "callback_data": "={{ $json.filas[0][0].callback_data }}"
+                    }
+                  },
+                  {
+                    "text": "={{ $json.filas[0][1].text }}",
+                    "additionalFields": {
+                      "callback_data": "={{ $json.filas[0][1].callback_data }}"
+                    }
+                  },
+                  {
+                    "text": "={{ $json.filas[0][2].text }}",
+                    "additionalFields": {
+                      "callback_data": "={{ $json.filas[0][2].callback_data }}"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "row": {
+                "buttons": [
+                  {
+                    "text": "={{ $json.filas[1][0].text }}",
+                    "additionalFields": {
+                      "callback_data": "={{ $json.filas[1][0].callback_data }}"
+                    }
+                  },
+                  {
+                    "text": "={{ $json.filas[1][1].text }}",
+                    "additionalFields": {
+                      "callback_data": "={{ $json.filas[1][1].callback_data }}"
+                    }
+                  },
+                  {
+                    "text": "={{ $json.filas[1][2].text }}",
+                    "additionalFields": {
+                      "callback_data": "={{ $json.filas[1][2].callback_data }}"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "row": {
+                "buttons": [
+                  {
+                    "text": "={{ $json.filas[2][0].text }}",
+                    "additionalFields": {
+                      "callback_data": "={{ $json.filas[2][0].callback_data }}"
+                    }
+                  },
+                  {
+                    "text": "={{ $json.filas[2][1].text }}",
+                    "additionalFields": {
+                      "callback_data": "={{ $json.filas[2][1].callback_data }}"
+                    }
+                  },
+                  {
+                    "text": "={{ $json.filas[2][2].text }}",
+                    "additionalFields": {
+                      "callback_data": "={{ $json.filas[2][2].callback_data }}"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "row": {
+                "buttons": [
+                  {
+                    "text": "={{ $json.filas[3][0].text }}",
+                    "additionalFields": {
+                      "callback_data": "={{ $json.filas[3][0].callback_data }}"
+                    }
+                  },
+                  {
+                    "text": "={{ $json.filas[3][1].text }}",
+                    "additionalFields": {
+                      "callback_data": "={{ $json.filas[3][1].callback_data }}"
+                    }
+                  },
+                  {
+                    "text": "={{ $json.filas[3][2].text }}",
+                    "additionalFields": {
+                      "callback_data": "={{ $json.filas[3][2].callback_data }}"
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "additionalFields": {}
+      },
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        0,
+        0
+      ],
+      "id": "a8154a55-1c54-43ea-9243-a0739d0d3f74",
+      "name": "Mostrar Selector Horario"
+    }
+  ],
+  "connections": {},
+  "pinData": {}
+}
